@@ -110,3 +110,7 @@ section{margin-bottom:0}
 .chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
 .chips li{background:#eaf2fa;color:var(--blue-dk);border:1px solid #cfe0f1;border-radius:999px;padding:8px 16px;font-weight:600}
 .site-footer .credit{margin-top:.8em;font-size:.85rem;color:#8b97a6}
+.kicker{text-transform:uppercase;letter-spacing:.08em;font-weight:700;font-size:.85rem;color:#ffd7d4;margin:0 0 .6em}
+.callout{background:#eaf7ef;border-left:4px solid var(--wa);padding:12px 16px;border-radius:6px}
+.page-head .btns{margin-top:8px}
+@media (max-width:1060px) and (min-width:761px){.nav{gap:14px}.nav a{font-size:.95rem}}
